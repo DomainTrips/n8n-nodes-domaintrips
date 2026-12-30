@@ -1,0 +1,26 @@
+{
+  "name": "n8n-nodes-domaintrips",
+  "version": "0.1.0",
+  "description": "n8n community node for DomainTrips: WHOIS, DNS, SSL, email, security and SEO checks in your n8n workflows.",
+  "keywords": ["n8n-community-node-package", "n8n", "domaintrips", "whois", "dns", "ssl", "security", "seo", "domain"],
+  "license": "MIT",
+  "homepage": "https://domaintrips.com/docs",
+  "author": {
+    "name": "DomainTrips",
+    "email": "support@domaintrips.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DomainTrips/n8n-nodes-domaintrips.git"
+  },
+  "main": "index.js",
+  "files": ["dist", "index.js"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["dist/credentials/DomainTripsApi.credentials.js"],
+    "nodes": ["dist/nodes/DomainTrips/DomainTrips.node.js"]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

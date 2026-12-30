@@ -1,0 +1,10 @@
+{
+  "node": "n8n-nodes-domaintrips.domainTrips",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Development", "Utility"],
+  "resources": {
+    "credentialDocumentation": [{ "url": "https://domaintrips.com/api-keys" }],
+    "primaryDocumentation": [{ "url": "https://domaintrips.com/docs" }]
+  }
+}
